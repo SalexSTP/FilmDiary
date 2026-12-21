@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FilmDiary.App/FilmDiary.App.csproj" />
+  <Project Path="FilmDiary.Data/FilmDiary.Data.csproj" />
+</Solution>
